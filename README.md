@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="./bosskie-motion.svg" width="100%" alt="Bosskie, motion designer and tool builder in Paris">
+  <img src="./bosskie-wordmark.svg" width="100%" alt="Bosskie, motion designer and tool builder in Paris">
 </p>
 
-I design things that move, then write the scripts that stop me doing the boring parts twice.
+Hi 👋 I’m Bosskie, *motion designer* based in Paris.
 
-### Now rendering
+### Now
 - **After Effects tools**: extensions and scripts for a faster motion workflow
 - **Automation**: self-hosted apps, bots and agentic AI experiments
 - **Off the timeline**: building and flying FPV drones
