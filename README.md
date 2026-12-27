@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="./bosskie-wordmark.svg" width="100%" alt="Bosskie, motion designer and tool builder in Paris">
+  <img src="./bosskie-timeline.svg" width="100%" alt="Bosskie, motion designer and tool builder in Paris">
 </p>
-
-Hi 👋 I’m Bosskie, *motion designer* based in Paris.
 
 ### Now
 - **After Effects tools**: extensions and scripts for a faster motion workflow
