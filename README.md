@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./bosskie-banner.svg" width="100%" alt="Bosskie, motion designer and tool builder in Paris">
+  <img src="./bosskie-motion.svg" width="100%" alt="Bosskie, motion designer and tool builder in Paris">
 </p>
 
 I design things that move, then write the scripts that stop me doing the boring parts twice.
